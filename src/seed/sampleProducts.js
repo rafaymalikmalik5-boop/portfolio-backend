@@ -1,0 +1,36 @@
+module.exports = [
+  {
+    title: 'Antique Brass Compass',
+    description: '19th-century maritime compass with intricate engravings.',
+    imageUrl: 'https://images.unsplash.com/photo-1505577058444-a3dab90d4253?q=80&w=1200&auto=format&fit=crop',
+    priceCents: 4500,
+    category: 'Navigation',
+    inventory: 10,
+    featured: true,
+  },
+  {
+    title: 'Geode Amethyst',
+    description: 'Deep violet amethyst geode, museum-grade sparkle.',
+    imageUrl: 'https://images.unsplash.com/photo-1535905557558-afc4877a26fc?q=80&w=1200&auto=format&fit=crop',
+    priceCents: 3200,
+    category: 'Minerals',
+    inventory: 8,
+  },
+  {
+    title: 'Vintage Film Camera',
+    description: 'Classic 35mm camera, fully functional with manual controls.',
+    imageUrl: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200&auto=format&fit=crop',
+    priceCents: 9900,
+    category: 'Photography',
+    inventory: 5,
+    featured: true,
+  },
+  {
+    title: 'Astronomical Chart',
+    description: 'Star map print on aged parchment, 24x36 inches.',
+    imageUrl: 'https://images.unsplash.com/photo-1457364887197-9150188c107b?q=80&w=1200&auto=format&fit=crop',
+    priceCents: 2600,
+    category: 'Astronomy',
+    inventory: 12,
+  },
+];
